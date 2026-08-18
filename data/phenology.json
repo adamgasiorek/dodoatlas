@@ -1,0 +1,473 @@
+[
+  {
+    "speciesId": "borowik-szlachetny",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.46,
+      0.85,
+      0.85,
+      0.46,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": {
+      "opis": "noce jeszcze zbyt ciepłe — hamuje",
+      "mnoznik": 0.8
+    }
+  },
+  {
+    "speciesId": "podgrzybek-brunatny",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.4,
+      0.76,
+      0.9,
+      0.76,
+      0.4,
+      0
+    ],
+    "modyfikatorPogodowy": {
+      "opis": "wilgotno po opadach z 12.08 — sprzyja",
+      "mnoznik": 1.2
+    }
+  },
+  {
+    "speciesId": "pieprznik-kurka",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.4,
+      0.76,
+      0.9,
+      0.76,
+      0.4,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": {
+      "opis": "wilgotno po opadach z 12.08 — sprzyja",
+      "mnoznik": 1.25
+    }
+  },
+  {
+    "speciesId": "maslak-zwyczajny",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.46,
+      0.85,
+      0.85,
+      0.46,
+      0
+    ],
+    "modyfikatorPogodowy": {
+      "opis": "spadek temperatury nocą — sprzyja",
+      "mnoznik": 1.15
+    }
+  },
+  {
+    "speciesId": "kozlarz-babka",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.4,
+      0.76,
+      0.9,
+      0.76,
+      0.4,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": {
+      "opis": "wilgotno w dolinach — sprzyja",
+      "mnoznik": 1.1
+    }
+  },
+  {
+    "speciesId": "muchomor-czerwony",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.46,
+      0.85,
+      0.85,
+      0.46,
+      0
+    ],
+    "modyfikatorPogodowy": {
+      "opis": "pierwsze chłodniejsze noce — sprzyja",
+      "mnoznik": 1.1
+    }
+  },
+  {
+    "speciesId": "zawilec-gajowy",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0.54,
+      0.9,
+      0.54,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "przylaszczka-pospolita",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0.69,
+      0.69,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "wrzos-zwyczajny",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.46,
+      0.85,
+      0.85,
+      0.46,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": {
+      "opis": "słonecznie i sucho — pełnia kwitnienia",
+      "mnoznik": 1.1
+    }
+  },
+  {
+    "speciesId": "czosnek-niedzwiedzi",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0.69,
+      0.69,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "niecierpek-gruczolowaty",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.54,
+      0.9,
+      0.54,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "bocian-bialy",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0.37,
+      0.69,
+      0.88,
+      0.88,
+      0.69,
+      0.37,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "jerzyk",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0.4,
+      0.76,
+      0.9,
+      0.76,
+      0.4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "zuraw",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0.31,
+      0.54,
+      0.73,
+      0.86,
+      0.9,
+      0.86,
+      0.73,
+      0.54,
+      0.31,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "dzieciol-duzy",
+    "prawdopodobnosc": [
+      0.27,
+      0.46,
+      0.62,
+      0.75,
+      0.85,
+      0.89,
+      0.89,
+      0.85,
+      0.75,
+      0.62,
+      0.46,
+      0.27
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "kos",
+    "prawdopodobnosc": [
+      0.27,
+      0.46,
+      0.62,
+      0.75,
+      0.85,
+      0.89,
+      0.89,
+      0.85,
+      0.75,
+      0.62,
+      0.46,
+      0.27
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "paz-krolowej",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0.4,
+      0.76,
+      0.9,
+      0.76,
+      0.4,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "modraszek-ikar",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0.4,
+      0.76,
+      0.9,
+      0.76,
+      0.4,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "wazka-plaskobrzucha",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0.46,
+      0.85,
+      0.85,
+      0.46,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "trzmiel-ziemny",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0.32,
+      0.58,
+      0.78,
+      0.89,
+      0.89,
+      0.78,
+      0.58,
+      0.32,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "zaba-trawna",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0.32,
+      0.58,
+      0.78,
+      0.89,
+      0.89,
+      0.78,
+      0.58,
+      0.32,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "ropucha-szara",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0.32,
+      0.58,
+      0.78,
+      0.89,
+      0.89,
+      0.78,
+      0.58,
+      0.32,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "kruszczyk-blotny",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.54,
+      0.9,
+      0.54,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "bocian-czarny",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0.4,
+      0.76,
+      0.9,
+      0.76,
+      0.4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  },
+  {
+    "speciesId": "nietoperz-nocek-duzy",
+    "prawdopodobnosc": [
+      0,
+      0,
+      0,
+      0.34,
+      0.63,
+      0.83,
+      0.9,
+      0.83,
+      0.63,
+      0.34,
+      0,
+      0
+    ],
+    "modyfikatorPogodowy": null
+  }
+]

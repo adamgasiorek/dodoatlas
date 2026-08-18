@@ -1,0 +1,60 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 300"
+  width="400"
+  height="300"
+  role="img"
+  aria-label="jerzyk — zdjęcie demonstracyjne"
+>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#152a45" /><stop
+        offset="1"
+        stop-color="#33628f"
+      />
+    </linearGradient></defs>
+  <rect width="400" height="300" fill="url(#g)" />
+  <circle cx="346" cy="236" r="69" fill="#ffffff" opacity="0.10" /><circle
+    cx="283"
+    cy="296"
+    r="70"
+    fill="#ffffff"
+    opacity="0.11"
+  /><circle cx="234" cy="264" r="90" fill="#ffffff" opacity="0.15" /><circle
+    cx="66"
+    cy="76"
+    r="42"
+    fill="#ffffff"
+    opacity="0.08"
+  /><circle cx="57" cy="65" r="111" fill="#ffffff" opacity="0.10" /><circle
+    cx="71"
+    cy="11"
+    r="50"
+    fill="#ffffff"
+    opacity="0.09"
+  /><circle cx="224" cy="274" r="74" fill="#ffffff" opacity="0.16" />
+  <text
+    x="200"
+    y="150"
+    font-size="86"
+    text-anchor="middle"
+    dominant-baseline="central"
+  >🐦</text>
+  <text
+    x="200"
+    y="238"
+    font-size="19"
+    font-family="system-ui, sans-serif"
+    font-weight="600"
+    fill="#ffffff"
+    text-anchor="middle"
+  >jerzyk</text>
+  <text
+    x="200"
+    y="262"
+    font-size="13"
+    font-family="system-ui, sans-serif"
+    fill="#ffffff"
+    opacity="0.72"
+    text-anchor="middle"
+  >zdjęcie demonstracyjne</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 300"
+  width="400"
+  height="300"
+  role="img"
+  aria-label="paź królowej — zdjęcie demonstracyjne"
+>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d1a3d" /><stop
+        offset="1"
+        stop-color="#6b4394"
+      />
+    </linearGradient></defs>
+  <rect width="400" height="300" fill="url(#g)" />
+  <circle cx="236" cy="85" r="37" fill="#ffffff" opacity="0.11" /><circle
+    cx="186"
+    cy="157"
+    r="101"
+    fill="#ffffff"
+    opacity="0.17"
+  /><circle cx="95" cy="177" r="57" fill="#ffffff" opacity="0.12" /><circle
+    cx="133"
+    cy="66"
+    r="116"
+    fill="#ffffff"
+    opacity="0.15"
+  /><circle cx="330" cy="151" r="55" fill="#ffffff" opacity="0.13" /><circle
+    cx="396"
+    cy="278"
+    r="101"
+    fill="#ffffff"
+    opacity="0.08"
+  /><circle cx="281" cy="120" r="47" fill="#ffffff" opacity="0.14" />
+  <text
+    x="200"
+    y="150"
+    font-size="86"
+    text-anchor="middle"
+    dominant-baseline="central"
+  >🦋</text>
+  <text
+    x="200"
+    y="238"
+    font-size="19"
+    font-family="system-ui, sans-serif"
+    font-weight="600"
+    fill="#ffffff"
+    text-anchor="middle"
+  >paź królowej</text>
+  <text
+    x="200"
+    y="262"
+    font-size="13"
+    font-family="system-ui, sans-serif"
+    fill="#ffffff"
+    opacity="0.72"
+    text-anchor="middle"
+  >zdjęcie demonstracyjne</text>
+</svg>
