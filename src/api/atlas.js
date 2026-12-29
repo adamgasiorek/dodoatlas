@@ -22,7 +22,7 @@ const mapStatus = (r) => ({ code: r.code, pl: r.name_pl, en: r.name_en, order: r
 
 const rangeCache = new Map();
 
-async function get(path) {
+export async function get(path) {
   const res = await fetch(`/api/${path}`);
   if (!res.ok) throw new Error(`api: ${path} → ${res.status}`);
   return res.json();

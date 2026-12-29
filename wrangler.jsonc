@@ -10,8 +10,9 @@
   // Off by default once routes are set; kept as a fallback address.
   "workers_dev": true,
   "assets": {
+    "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/admin*"]
   },
   // No database_id: wrangler finds the database by name; `npm run deploy` creates it the first time.
   "d1_databases": [{ "binding": "DB", "database_name": "dodo-atlas" }]
