@@ -89,7 +89,7 @@ export default function BaseMap() {
     return () => window.removeEventListener("resize", onResize);
   }, []);
 
-  // ---------- data from Firestore (REST via src/api/atlas.js) ----------
+  // ---------- data from the API (src/api/atlas.js) ----------
   const [atlas, setAtlas] = useState(null); // { species, groups, statuses } | null
   useEffect(() => {
     let alive = true;
@@ -287,7 +287,7 @@ export default function BaseMap() {
     const token = ++rangeTokenRef.current;
     if (!id) { src.setData(EMPTY_FC); return; }
     const sp = SPECIES_BY_ID[id];
-    // geometry fetched per species from Firestore (ranges/<id>.feature)
+    // geometry fetched per species from the API (/api/ranges/<id>)
     getRange(id)
       .then((feat) => {
         if (token !== rangeTokenRef.current) return; // race — the newer selection wins

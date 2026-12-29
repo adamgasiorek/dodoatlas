@@ -10,3 +10,11 @@ _fresh/
 # npm + other dependencies
 node_modules/
 vendor/
+
+# Cloudflare / Vite
+.wrangler/
+.dev.vars
+.vite/
+dist/
+.DS_Store
+service-account.json

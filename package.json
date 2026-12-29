@@ -4,7 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "predev": "npm run db:local",
     "dev": "vite",
+    "pretest": "npm run db:local",
+    "test": "node --test \"worker/*.test.js\"",
+    "deploy": "vite build && (wrangler d1 info dodo-atlas || wrangler d1 create dodo-atlas) && wrangler d1 migrations apply DB --remote && wrangler deploy",
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview"
@@ -15,11 +20,12 @@
     "react-dom": "^19.2.7"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.4",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.3",
-    "firebase-admin": "^13.10.0",
     "oxlint": "^1.71.0",
-    "vite": "^8.1.1"
+    "vite": "^8.1.1",
+    "wrangler": "^4.177.0"
   }
 }

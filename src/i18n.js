@@ -1,5 +1,5 @@
 // UI strings (PL/EN) — part of the app, not data, so they live in the code.
-// Species/group/status labels come from Firestore (src/api/atlas.js).
+// Species/group/status labels come from the database (src/api/atlas.js).
 export const i18n = {
   pl: {
     appSub: "Atlas zasięgów zwierząt", mapTitle: "Mapa świata",

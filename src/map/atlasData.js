@@ -1,8 +1,8 @@
 // Dodo Atlas — database SEED: species, group and IUCN status definitions.
 // Ranges are approximate (illustrative) polygons, not IUCN data.
 //
-// Source seed (reference) — live data lives in Firestore (species/groups/
-// statuses/ranges collections), and the app reads it via src/api/atlas.js.
+// Source seed (reference) — live data lives in Cloudflare D1 (species/groups/
+// statuses/ranges tables), and the app reads it via src/api/atlas.js.
 // This file is NOT imported by the app; it exists to rebuild the database.
 // Geo helpers are in src/map/geo.js, UI strings in src/i18n.js.
 
