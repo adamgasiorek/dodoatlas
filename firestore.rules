@@ -1,0 +1,10 @@
+rules_version = '2';
+// Atlas data is public read-only; writes only via the Admin SDK / console / MCP.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{col}/{id} {
+      allow read: if col in ['species', 'groups', 'statuses', 'ranges'];
+      allow write: if false;
+    }
+  }
+}

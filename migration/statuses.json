@@ -1,0 +1,38 @@
+[
+  {
+    "code": "EX",
+    "name_pl": "Wymarły",
+    "name_en": "Extinct",
+    "sort": 0
+  },
+  {
+    "code": "CR",
+    "name_pl": "Krytycznie zagrożony",
+    "name_en": "Critically Endangered",
+    "sort": 1
+  },
+  {
+    "code": "EN",
+    "name_pl": "Zagrożony",
+    "name_en": "Endangered",
+    "sort": 2
+  },
+  {
+    "code": "VU",
+    "name_pl": "Narażony",
+    "name_en": "Vulnerable",
+    "sort": 3
+  },
+  {
+    "code": "NT",
+    "name_pl": "Bliski zagrożenia",
+    "name_en": "Near Threatened",
+    "sort": 4
+  },
+  {
+    "code": "LC",
+    "name_pl": "Najmniejszej troski",
+    "name_en": "Least Concern",
+    "sort": 5
+  }
+]

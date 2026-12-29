@@ -1,0 +1,42 @@
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.dodo-scroll::-webkit-scrollbar {
+  width: 9px;
+}
+.dodo-scroll::-webkit-scrollbar-thumb {
+  background: rgba(140, 150, 160, 0.34);
+  border-radius: 8px;
+}
+.dodo-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@keyframes dodoFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes dodoPop {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
