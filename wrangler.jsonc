@@ -3,6 +3,12 @@
   "name": "dodo-atlas",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "dodoatlas.com", "custom_domain": true },
+    { "pattern": "www.dodoatlas.com", "custom_domain": true }
+  ],
+  // Off by default once routes are set; kept as a fallback address.
+  "workers_dev": true,
   "assets": {
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*"]

@@ -4,6 +4,8 @@ Interactive atlas of animal ranges on a 3D globe — Vite + React + MapLibre GL.
 Species (family / IUCN status filters, search, PL/EN i18n) on an OpenFreeMap vector
 basemap, with the selected species' range drawn on the sphere.
 
+Live: <https://dodoatlas.com>
+
 ## Running
 
 ```
