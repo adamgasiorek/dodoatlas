@@ -753,6 +753,9 @@ export default function BaseMap() {
               <div style={st.infoNote}>
                 <a href="https://github.com/adamgasiorek/dodoatlas#credits" style={{ color: "inherit" }}>{txt.rangeCredits}</a>
               </div>
+              <div style={st.infoNote}>
+                <a href="https://github.com/adamgasiorek/dodoatlas/blob/main/PHOTOS.md" style={{ color: "inherit" }}>{txt.photoCredits}</a>
+              </div>
             </div>
           </div>
         </div>
