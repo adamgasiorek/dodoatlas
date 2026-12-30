@@ -750,6 +750,9 @@ export default function BaseMap() {
               ))}
               <div style={st.modalDivider} />
               <div style={st.infoNote}>{txt.approx}</div>
+              <div style={st.infoNote}>
+                <a href="https://github.com/adamgasiorek/dodoatlas#credits" style={{ color: "inherit" }}>{txt.rangeCredits}</a>
+              </div>
             </div>
           </div>
         </div>

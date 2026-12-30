@@ -19,6 +19,11 @@ test("every species has a group, a status and a range", async () => {
   }
 });
 
+test("no two species share the same range", async () => {
+  const { results } = await env.DB.prepare("SELECT json_extract(feature, '$.geometry') AS g FROM ranges").all();
+  assert.equal(new Set(results.map((r) => r.g)).size, results.length);
+});
+
 test("unknown paths and writes are refused", async () => {
   assert.equal((await call("/api/ranges/nope")).status, 404);
   assert.equal((await call("/api/nope")).status, 404);

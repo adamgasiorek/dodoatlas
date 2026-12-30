@@ -14,7 +14,7 @@ export const i18n = {
     resultsNone: "Brak gatunków dla wybranych filtrów.", legend: "Legenda",
     mapLayers: "Warstwy mapy", animals: "Zwierzęta", all: "Wszystkie", clear: "Wyczyść", statusShort: "Status", langTitle: "Zmień język (PL / EN)",
     settings: "Ustawienia", settingsTitle: "Ustawienia mapy", browse: "Gatunki", family: "Rodzina", statusThreat: "Status zagrożenia", threatened: "Zagrożone", critical: "Krytyczne", areas: "Obszary", category: "Kategoria", featured: "Wyróżnione", other: "Inne", lang: "Język", about: "O aplikacji", aboutText: "Interaktywny atlas zasięgów zwierząt. Klikaj markery na globie, filtruj po rodzinie i statusie ochrony IUCN, otwieraj szczegóły gatunków.",
-    group: "Grupa", approx: "Zasięg przybliżony (poglądowy)", searchEmpty: "Zacznij pisać, aby znaleźć gatunek", addToMap: "Dodano do mapy",
+    group: "Grupa", approx: "Zasięg przybliżony (poglądowy)", rangeCredits: "Zasięgi: iNaturalist (CC BY 4.0), oczyszczone i uproszczone", searchEmpty: "Zacznij pisać, aby znaleźć gatunek", addToMap: "Dodano do mapy",
   },
   en: {
     appSub: "Animal range atlas", mapTitle: "World map",
@@ -29,6 +29,6 @@ export const i18n = {
     resultsNone: "No species match the current filters.", legend: "Legend",
     mapLayers: "Map layers", animals: "Animals", all: "All", clear: "Clear", statusShort: "Status", langTitle: "Switch language (PL / EN)",
     settings: "Settings", settingsTitle: "Map settings", browse: "Species", family: "Family", statusThreat: "Conservation status", threatened: "Threatened", critical: "Critical", areas: "Areas", category: "Category", featured: "Featured", other: "Other", lang: "Language", about: "About", aboutText: "Interactive animal range atlas. Tap markers on the globe, filter by family and IUCN status, open species details.",
-    group: "Group", approx: "Approximate range", searchEmpty: "Start typing to find a species", addToMap: "Added to map",
+    group: "Group", approx: "Approximate range", rangeCredits: "Ranges: iNaturalist (CC BY 4.0), cleaned and simplified", searchEmpty: "Start typing to find a species", addToMap: "Added to map",
   },
 };

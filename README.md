@@ -48,6 +48,11 @@ pushes to `main` only build.
 
 By hand: `npx wrangler login`, then `npm run deploy`.
 
-## Attribution
+## Credits
 
 © OpenFreeMap © OpenMapTiles © OpenStreetMap, Natural Earth — shown in the map footer.
+
+- **Ranges:** [iNaturalist Open Range Maps](https://www.inaturalist.org/pages/range_maps),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cleaned and simplified. They are modelled from
+  sightings, so still approximate. Six species keep a hand-drawn outline; see
+  [the migration](migrations/0003_inaturalist_ranges.sql).

@@ -1,5 +1,5 @@
 // Dodo Atlas — database SEED: species, group and IUCN status definitions.
-// Ranges are approximate (illustrative) polygons, not IUCN data.
+// Ranges here are the original hand-drawn outlines; migrations/0003_inaturalist_ranges.sql replaced most of them.
 //
 // Source seed (reference) — live data lives in Cloudflare D1 (species/groups/
 // statuses/ranges tables), and the app reads it via src/api/atlas.js.
